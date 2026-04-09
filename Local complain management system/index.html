@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complaint Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔷 Header -->
+<header class="header">
+  <div class="logo-container">
+    <img src="logo.png" class="logo-img">
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#form">Register</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<!-- 🔷 Slider -->
+<section class="slider">
+  <div class="slides">
+<img src="water-crisis.jpg">
+<img src="electricity.jpg">
+
+<img src="road.jpg">
+<img src="busy-crowded-traffic-jam-road_53876-123104.avif">
+
+  </div>
+</section>
+
+<!-- 🔷 Button -->
+<div class="center">
+  <button onclick="showForm()">Register Complaint</button>
+</div>
+
+<!-- 🔷 Complaint Form -->
+<section id="formSection" class="form-container">
+  <h2>Submit Complaint</h2>
+  <form>
+    <input type="text" placeholder="Title" required>
+    <textarea placeholder="Description" required></textarea>
+    <select>
+      <option>Water</option>
+      <option>Electricity</option>
+      <option>Road</option>
+    </select>
+    <input type="text" placeholder="Location" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<!-- 🔷 Footer -->
+<footer>
+  <p>© 2026 Complaint Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
